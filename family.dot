@@ -1,0 +1,18 @@
+digraph family {
+  "ivan" -> "petr";
+  "olga" -> "petr";
+  "ivan" -> "maria";
+  "olga" -> "maria";
+  "petr" -> "alex";
+  "anna" -> "alex";
+  "petr" -> "elena";
+  "anna" -> "elena";
+  "maria" -> "nikita";
+  "sergey" -> "nikita";
+  "maria" -> "irina";
+  "sergey" -> "irina";
+  "dmitry" -> "anna";
+  "svetlana" -> "anna";
+  "oleg" -> "sergey";
+  "kate" -> "sergey";
+}
